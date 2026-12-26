@@ -1,62 +1,62 @@
-[Diffusion foundation]
+[Diffusion]
 
-Diffusion Policy: Visuomotor Policy Learning via Action Diffusion
+Diffusion Policy
 공동 1저자  | Cheng Chi, Zhenjia Xu
 교신저자    | Cheng Chi
 핵심어      | 모방학습, 시각운동 제어, 행동 시퀀스, 재계획
 
-Classifier-Free Diffusion Guidance
+CFG
 1저자       | Jonathan Ho
 교신저자    | 미표기
 핵심어      | 조건부 생성, 조건 제거, 가이던스, 다양성
 
-Zero-Shot Robotic Manipulation with Pretrained Image-Editing Diffusion Models
+SuSIE
 공동 1저자  | Kevin Black, Mitsuhiko Nakamoto
 교신저자    | 미표기
 핵심어      | 이미지 편집, 언어 지시, 중간 목표, 로봇 조작
 
-Is Conditional Generative Modeling All You Need for Decision-Making?
+Decision Diffuser
 공동 1저자  | Anurag Ajay, Yilun Du, Abhi Gupta
 교신저자    | Anurag Ajay, Yilun Du, Abhi Gupta
 핵심어      | 오프라인 강화학습, 누적 보상, 궤적 계획, 역동역학
 
 
-[RL foundation]
+[RL]
 
-Proximal Policy Optimization Algorithms
+PPO
 1저자       | John Schulman
 교신저자    | 미표기
 핵심어      | 정책 경사, 확률비, 클리핑, 이점 함수
 
-Direct Preference Optimization: Your Language Model is Secretly a Reward Model
+DPO
 공동 1저자  | Rafael Rafailov, Archit Sharma, Eric Mitchell
 교신저자    | 미표기
 핵심어      | 선호 학습, 쌍별 비교, 암묵적 보상, 정책 정렬
 
-Maximum Entropy Inverse Reinforcement Learning of Diffusion Models with Energy-Based Models
+DxMI
 1저자       | Sangwoong Yoon
 교신저자    | Dohyun Kwon, Yung-Kyun Noh, Frank C. Park
 핵심어      | 역강화학습, 최대 엔트로피, 밀도 추정, 고속 샘플링
 
 
-[physicalAIwithRL]
+[RobotRL]
 
-Planning with Diffusion for Flexible Behavior Synthesis
+Diffuser
 공동 1저자  | Michael Janner, Yilun Du
 교신저자    | Michael Janner, Yilun Du
 핵심어      | 궤적 최적화, 보상 유도, 목표 조건화, 장기 계획
 
-Diffusion Policy Policy Optimization
+DPPO
 1저자       | Allen Z. Ren
 교신저자    | 미표기
 핵심어      | 정책 미세조정, 연속 제어, 탐색, Sim-to-Real
 
-RoDiF: Robust Direct Fine-Tuning of Diffusion Policies with Corrupted Human Feedback
+RoDiF
 1저자       | Amitesh Vatsa
 교신저자    | 미표기
 핵심어      | 선호 최적화, 인간 피드백, 라벨 잡음, 강건성
 
-CFG-Policy: Unified Diffusion Policy Learning Framework via Classifier-free Guidance
+CFG-Policy
 공동 1저자  | Shutong Ding, Zhaoyang Liu
 교신저자    | Ye Shi
 핵심어      | 탐색, 활용, 정책 결합, 온라인 강화학습
