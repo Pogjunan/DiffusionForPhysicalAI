@@ -1,13 +1,131 @@
 [Diffusion]
 
-Diffusion Policy
+Level 01 · Diffusion Policy, Imitation Learning
+칼럼        | 로봇은 왜 좌표 16개를 만들고 8개만 실행할까?
+경로        | Diffusion/column.md
+
+A Reduction of Imitation Learning and Structured Prediction to No-Regret Online Learning
+1저자       | Stéphane Ross
+핵심어      | 시연, 분포 변화, 데이터 집계
+원문        | https://proceedings.mlr.press/v15/ross11a.html
+
+Diffusion Policy: Visuomotor Policy Learning via Action Diffusion
 공동 1저자  | Cheng Chi, Zhenjia Xu
 교신저자    | Cheng Chi
 핵심어      | 모방학습, 시각운동 제어, 행동 시퀀스, 재계획
 원문        | https://arxiv.org/pdf/2303.04137
 
 
+[Robotics]
+
+Level 02 · Robotics Control, Kinematics
+칼럼        | 카메라에서 본 점까지 로봇 손끝은 어떻게 움직일까?
+경로        | Robotics/column.md
+
+Modern Robotics: Mechanics, Planning, and Control — §3.3.1
+저자        | Kevin M. Lynch, Frank C. Park
+핵심어      | 좌표계, 회전, 평행이동, 동차변환
+원문        | https://modernrobotics.northwestern.edu/nu-gm-book-resource/3-3-1-homogeneous-transformation-matrices/
+
+Modern Robotics: Mechanics, Planning, and Control — Chapter 4
+저자        | Kevin M. Lynch, Frank C. Park
+핵심어      | 관절각, 순기구학, 손끝 자세
+원문        | https://modernrobotics.northwestern.edu/chapters/chapter4/
+
+Modern Robotics: Mechanics, Planning, and Control — Chapter 5
+저자        | Kevin M. Lynch, Frank C. Park
+핵심어      | 자코비안, 속도, 특이점
+원문        | https://modernrobotics.northwestern.edu/chapters/chapter5/
+
+Modern Robotics: Mechanics, Planning, and Control — Chapter 6
+저자        | Kevin M. Lynch, Frank C. Park
+핵심어      | 역기구학, 수치해, 도달 가능성
+원문        | https://modernrobotics.northwestern.edu/chapters/chapter6/
+
+Modern Robotics: Mechanics, Planning, and Control — §11.3
+저자        | Kevin M. Lynch, Frank C. Park
+핵심어      | 위치 오차, 속도 명령, 피드백
+원문        | https://modernrobotics.northwestern.edu/nu-gm-book-resource/11-3-motion-control-with-velocity-inputs-part-1-of-3/
+
+
+[Agent]
+
+Level 03 · LLM Agent, Code as Policies
+칼럼        | 같은 모델에 다른 도구를 주면 왜 결과가 달라질까?
+경로        | Agent/column.md
+
+Code as Policies: Language Model Programs for Embodied Control
+1저자       | Jacky Liang
+핵심어      | 코드 생성, 인식 함수, 제어 함수, 피드백
+원문        | https://arxiv.org/abs/2209.07753
+
+Why is Astra better on Codex for robotics?
+글쓴이      | Drew Nguyen · Robocurve
+핵심어      | 제어 도구, 호출 한도, 동작 묶음, 비교 실험
+원문        | https://robocurve.org/blog/codex-vs-inspect-robots/
+
+The Robot Explosion
+글쓴이      | Jannik Schilling, XK Lu · Pantheon
+핵심어      | 실물 로봇, 완수율, 실행 환경, 시나리오
+원문        | https://pantheon.inc/the-robot-explosion
+
+
+[Recovery]
+
+Level 04 · Failure Detection, Recovery
+칼럼        | 우회하는 중일까, 같은 자리에서 헛밀고 있을까?
+경로        | Recovery/column.md
+
+Unpacking Failure Modes of Generative Policies: Runtime Monitoring of Consistency and Progress
+1저자       | Christopher Agia
+핵심어      | 행동 일관성, 과제 진척, 실패 감지
+원문        | https://arxiv.org/abs/2410.04640
+
+To Err is Robotic: Rapid Value-Based Trial-and-Error during Deployment
+1저자       | Maximilian Du
+핵심어      | 가치 함수, 진척도, 복구, 전략 재선택
+원문        | https://cicl.stanford.edu/papers/du2024robotic.pdf
+
+PLAMI: Efficient Robot Agents for Long-Horizon Manipulation
+1저자       | Sara Pieri
+핵심어      | 과제 분해, 실행 감시, 직접 개입, 종료 판정
+원문        | https://arxiv.org/html/2612.19034v1
+
+
+[Uncertainty]
+
+Level 05 · Uncertainty, Calibration
+칼럼        | 로봇이 말하는 성공 확률 90%를 믿어도 될까?
+경로        | Uncertainty/column.md
+
+The Beta Distribution — Stanford CS109 Lecture Notes #21
+저자        | Lisa Yan, Jerry Cain
+핵심어      | 베이즈 추론, 베타 사전분포, 베르누이 관측, 사후예측
+원문        | https://web.stanford.edu/class/archive/cs/cs109/cs109.1212/lectureNotes/LN21_beta.pdf
+
+Teaching Uncertainty Quantification in Machine Learning through Use Cases
+1저자       | Matias Valdenegro-Toro
+교신저자    | Matias Valdenegro-Toro
+핵심어      | 출력 분산, 베이지안 신경망, 데이터 불확실성, 모델 불확실성
+원문        | https://proceedings.mlr.press/v170/valdenegro-toro22a/valdenegro-toro22a.pdf
+
+On Calibration of Modern Neural Networks
+공동 1저자  | Chuan Guo, Geoff Pleiss, Yu Sun
+교신저자    | Chuan Guo, Geoff Pleiss, Yu Sun
+핵심어      | 확률 보정, 신뢰도 도표, ECE, Temperature Scaling
+원문        | https://proceedings.mlr.press/v70/guo17a/guo17a.pdf
+
+
 [FlowMatching]
+
+Level 06 · VLA, Flow Matching, Drifting
+칼럼        | 한 번에 생성하면 로봇도 더 빨리 대응할까?
+경로        | FlowMatching/column.md
+
+OpenVLA: An Open-Source Vision-Language-Action Model
+공동 1저자  | Moo Jin Kim, Karl Pertsch, Siddharth Karamcheti
+핵심어      | 시각, 언어, 행동 토큰, 자기회귀
+원문        | https://openvla.github.io/
 
 Flow Matching for Generative Modeling
 1저자       | Yaron Lipman
@@ -15,17 +133,46 @@ Flow Matching for Generative Modeling
 핵심어      | 확률 경로, 조건부 벡터장, 속도 예측, ODE
 원문        | https://arxiv.org/pdf/2210.02747
 
-π₀
+π₀: A Vision-Language-Action Flow Model for General Robot Control
 연구팀      | Physical Intelligence
-교신저자    | 미표기
+교신저자    | 개인 미표기 · 연구팀 연락처 제공
 핵심어      | VLA, 시각·언어 조건, Flow Matching, 행동 시퀀스
 원문        | https://arxiv.org/pdf/2410.24164
+
+Generative Modeling via Drifting
+1저자       | Mingyang Deng
+핵심어      | 생성 분포, 유인과 반발, 단일 단계 생성
+원문        | https://arxiv.org/abs/2602.04770
+
+Implicit Drifting Policy: One-Step Action Generation via Conditional Expert Geometry
+1저자       | Zemin Yang
+핵심어      | 조건부 행동 분포, 전문가 이웃, 단일 단계 행동 생성
+원문        | https://implicit-drifting-policy.github.io/
 
 
 [RL]
 
-PPO
+Level 07 · RL, PPO, DPPO
+칼럼        | 성공 보상은 어느 행동과 역확산 단계에 반영될까?
+경로        | RL/column.md
+
+Spinning Up in Deep RL — Part 1: Key Concepts in RL
+교육자료    | OpenAI
+핵심어      | MDP, 보상, 누적 보상, 가치 함수, Bellman 방정식
+원문        | https://spinningup.openai.com/en/latest/spinningup/rl_intro.html
+
+Spinning Up in Deep RL — Part 3: Intro to Policy Optimization
+교육자료    | OpenAI
+핵심어      | 정책 경사, 로그 확률, 기준선, 이점 함수
+원문        | https://spinningup.openai.com/en/latest/spinningup/rl_intro3.html
+
+Proximal Policy Optimization Algorithms
 1저자       | John Schulman
 교신저자    | 미표기
 핵심어      | 정책 경사, 확률비, 클리핑, 이점 함수
 원문        | https://arxiv.org/pdf/1707.06347
+
+Diffusion Policy Policy Optimization
+1저자       | Allen Z. Ren
+핵심어      | 확산 정책 미세조정, 확률적 역전이, 정책 경사
+원문        | https://arxiv.org/abs/2409.00588
